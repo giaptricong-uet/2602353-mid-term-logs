@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-fim29gl7\main.py", line 3
+    print(f"{tb:1f"}")
+                    ^
+SyntaxError: unterminated string literal (detected at line 3)
+=== #2 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-zbav5ujs\main.py", line 3
+    print(f"{tb:1f"}")
+                    ^
+SyntaxError: unterminated string literal (detected at line 3)
+=== #3 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-7ryhfn1d\main.py", line 3
+    print(f"{tb:1f"}")
+                    ^
+SyntaxError: unterminated string literal (detected at line 3)
+=== #4 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-x_ybap4e\main.py", line 3
+    print(f"{tb:1f"}")
+                    ^
+SyntaxError: unterminated string literal (detected at line 3)
+=== #5 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-qz6yufxq\main.py", line 3
+    print(f"{tb:1f"}")
+                    ^
+SyntaxError: unterminated string literal (detected at line 3)
