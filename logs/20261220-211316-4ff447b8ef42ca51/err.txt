@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-l49k4tul\main.py", line 1
+    ]
+    ^
+SyntaxError: unmatched ']'
+=== #2 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-6tgr_ams\main.py", line 1
+    ]
+    ^
+SyntaxError: unmatched ']'
+=== #3 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-15t70d33\main.py", line 1
+    ]
+    ^
+SyntaxError: unmatched ']'
+=== #4 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-ws5ppjjg\main.py", line 1
+    ]
+    ^
+SyntaxError: unmatched ']'
+=== #5 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-asxgavy2\main.py", line 1
+    ]
+    ^
+SyntaxError: unmatched ']'

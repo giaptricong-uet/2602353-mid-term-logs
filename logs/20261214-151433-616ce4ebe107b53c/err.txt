@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-uqdiln9p\main.py", line 3, in <module>
+    for i in rang(a,b+1):
+             ^^^^
+NameError: name 'rang' is not defined. Did you mean: 'range'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-g7cx25lz\main.py", line 3, in <module>
+    for i in rang(a,b+1):
+             ^^^^
+NameError: name 'rang' is not defined. Did you mean: 'range'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-8b2t219b\main.py", line 3, in <module>
+    for i in rang(a,b+1):
+             ^^^^
+NameError: name 'rang' is not defined. Did you mean: 'range'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-i9k6_a09\main.py", line 3, in <module>
+    for i in rang(a,b+1):
+             ^^^^
+NameError: name 'rang' is not defined. Did you mean: 'range'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-r4iv3geg\main.py", line 3, in <module>
+    for i in rang(a,b+1):
+             ^^^^
+NameError: name 'rang' is not defined. Did you mean: 'range'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-5aaig6__\main.py", line 3, in <module>
+    for i in rang(a,b+1):
+             ^^^^
+NameError: name 'rang' is not defined. Did you mean: 'range'?

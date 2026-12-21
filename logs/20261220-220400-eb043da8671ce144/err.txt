@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-pn962v_y\main.py", line 24, in <module>
+    print(i,dem)
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-9w7m8bs7\main.py", line 24, in <module>
+    print(i,dem)
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?

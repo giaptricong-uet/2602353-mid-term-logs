@@ -1,0 +1,5 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-g9ucgjil\main.py", line 4, in <module>
+    c=a.pop(i)
+IndexError: pop index out of range

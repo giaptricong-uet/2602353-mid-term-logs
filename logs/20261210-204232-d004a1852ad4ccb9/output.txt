@@ -18,3 +18,23 @@ Tam giac can
 Khong phai tam giac
 === #10 ===
 Khong phai tam giac
+=== #11 ===
+Tam giac deu
+=== #12 ===
+Tam giac can
+=== #13 ===
+Tam giac can
+=== #14 ===
+Khong phai tam giac
+=== #15 ===
+Khong phai tam giac
+=== #16 ===
+Tam giac deu
+=== #17 ===
+Tam giac can
+=== #18 ===
+Tam giac can
+=== #19 ===
+Khong phai tam giac
+=== #20 ===
+Khong phai tam giac

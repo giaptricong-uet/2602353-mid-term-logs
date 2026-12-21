@@ -1,0 +1,5 @@
+m=int(input())
+n=int(input())
+s1=input()
+s2=input()
+print(s1*m+s2*n)

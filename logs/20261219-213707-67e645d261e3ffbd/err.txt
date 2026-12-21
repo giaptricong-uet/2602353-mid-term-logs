@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-_dkah2ye\main.py", line 1, in <module>
+    ád
+NameError: name 'ád' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-qfxdldzv\main.py", line 1, in <module>
+    ád
+NameError: name 'ád' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-xtuhw0kq\main.py", line 1, in <module>
+    ád
+NameError: name 'ád' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-ty_s9rkv\main.py", line 1, in <module>
+    ád
+NameError: name 'ád' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-x4dtmlkp\main.py", line 1, in <module>
+    ád
+NameError: name 'ád' is not defined

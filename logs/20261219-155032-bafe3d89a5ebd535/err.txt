@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-apd2p8ga\main.py", line 3
+    print(f"{a:2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-79xbpmil\main.py", line 3
+    print(f"{a:2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-0l7sy1ej\main.py", line 3
+    print(f"{a:2f}"
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-vw7wewfl\main.py", line 3
+    print(f"{a:2f}"
+         ^
+SyntaxError: '(' was never closed

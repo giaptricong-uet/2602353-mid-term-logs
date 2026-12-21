@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-8qrerja8\main.py", line 3
+    if n=1:
+       ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-p2nar49e\main.py", line 3
+    if n=1:
+       ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-ebp4be97\main.py", line 3
+    if n=1:
+       ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-qd4rc86v\main.py", line 3
+    if n=1:
+       ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-vm8f8pec\main.py", line 3
+    if n=1:
+       ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-fqjbjocg\main.py", line 3
+    if n=1:
+       ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-p_gorj69\main.py", line 3
+    if n=1:
+       ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

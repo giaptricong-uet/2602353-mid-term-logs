@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-49e4wuqa\main.py", line 17
+    a=int(input("Nhập lại:")))
+                             ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-rhubtr4q\main.py", line 17
+    a=int(input("Nhập lại:")))
+                             ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-bgcs2pzm\main.py", line 17
+    a=int(input("Nhập lại:")))
+                             ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-tevboujz\main.py", line 17
+    a=int(input("Nhập lại:")))
+                             ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-_aq4v_ym\main.py", line 17
+    a=int(input("Nhập lại:")))
+                             ^
+SyntaxError: unmatched ')'
+=== #6 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-i7fin1pp\main.py", line 17
+    a=int(input("Nhập lại:")))
+                             ^
+SyntaxError: unmatched ')'
+=== #7 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-fb2dgdhv\main.py", line 17
+    a=int(input("Nhập lại:")))
+                             ^
+SyntaxError: unmatched ')'

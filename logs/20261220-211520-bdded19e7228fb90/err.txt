@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-_eosm5nf\main.py", line 2
+    print(f"{a*(1.007)**b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 2)
+=== #2 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-59706r0p\main.py", line 2
+    print(f"{a*(1.007)**b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 2)
+=== #3 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-od8eccr1\main.py", line 2
+    print(f"{a*(1.007)**b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 2)
+=== #4 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-pidayiup\main.py", line 2
+    print(f"{a*(1.007)**b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 2)
+=== #5 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-62z9ttrl\main.py", line 2
+    print(f"{a*(1.007)**b:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 2)
