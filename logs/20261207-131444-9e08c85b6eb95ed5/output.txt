@@ -106,3 +106,30 @@ True
 === #36 ===
 False
 False
+=== #37 ===
+True
+True
+=== #38 ===
+False
+True
+=== #39 ===
+True
+False
+=== #40 ===
+True
+True
+=== #41 ===
+False
+False
+=== #42 ===
+False
+True
+=== #43 ===
+True
+False
+=== #44 ===
+False
+True
+=== #45 ===
+False
+False

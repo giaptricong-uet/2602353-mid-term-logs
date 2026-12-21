@@ -54,3 +54,17 @@ show seem
 abb bba
 === #28 ===
 ab aa
+=== #29 ===
+egg add
+=== #30 ===
+paper title
+=== #31 ===
+foo bar
+=== #32 ===
+show same
+=== #33 ===
+show seem
+=== #34 ===
+abb bba
+=== #35 ===
+ab aa

@@ -150,3 +150,41 @@ ACDLORT
 R
 1
 TORR
+=== #21 ===
+ACDLORT
+R
+6
+color
+ratatat
+rat
+told
+bee
+cartload
+=== #22 ===
+acdlort
+r
+3
+Card
+CORAL
+Tractor
+=== #23 ===
+ABCDEFG
+A
+5
+aaaa
+abcdefg
+abcdefgh
+abc
+bbbb
+=== #24 ===
+ABCDEFG
+A
+3
+aaabbbc
+badge
+cafe
+=== #25 ===
+ACDLORT
+R
+1
+TORR
