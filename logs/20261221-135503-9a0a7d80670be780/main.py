@@ -1,0 +1,15 @@
+n=int(input())
+if n<=0:
+  print("Nhap so nguyen duong")
+else:
+  a=1
+  b=1
+  fib=0
+  i=1
+  while fib<=n:
+    fib=a+b
+    a=b
+    b=fib
+    i+=1
+  print(a, i)
+  

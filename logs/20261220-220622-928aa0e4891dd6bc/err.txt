@@ -1,6 +1,0 @@
-=== #1 ===
-Traceback (most recent call last):
-  File "C:\Users\cong\AppData\Local\Temp\py-run-8kmy0auu\main.py", line 24, in <module>
-    if ktra>=dem:
-       ^^^^
-NameError: name 'ktra' is not defined

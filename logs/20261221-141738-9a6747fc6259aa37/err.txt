@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-v0b0xznj\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-mca6vcq8\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-c0g8oe9i\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-ww5nvjul\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-8pqtg_di\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-0olud5_5\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-pcegh0do\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-_iz0c43_\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-wn1rtjku\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-km3p4prw\main.py", line 1, in <module>
+    sdf
+NameError: name 'sdf' is not defined

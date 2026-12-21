@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-b2nepuyj\main.py", line 1, in <module>
+    print(ord(a))
+              ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-w6di17l2\main.py", line 1, in <module>
+    print(ord(a))
+              ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-kwrr7560\main.py", line 1, in <module>
+    print(ord(a))
+              ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-ggqzxfcu\main.py", line 1, in <module>
+    print(ord(a))
+              ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-533kz3p6\main.py", line 1, in <module>
+    print(ord(a))
+              ^
+NameError: name 'a' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-7p9zth6a\main.py", line 1, in <module>
+    print(ord(a))
+              ^
+NameError: name 'a' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\cong\AppData\Local\Temp\py-run-zto7sqty\main.py", line 1, in <module>
+    print(ord(a))
+              ^
+NameError: name 'a' is not defined

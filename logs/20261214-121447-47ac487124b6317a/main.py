@@ -1,9 +1,0 @@
-a=list(map(int,input().split()))
-b=list(map(int,input().split()))
-c=[]
-for i in a:
-  if b==[]:
-    print("[]")
-  if i in b and i not in c:
-    c.append(i)
-print(c)

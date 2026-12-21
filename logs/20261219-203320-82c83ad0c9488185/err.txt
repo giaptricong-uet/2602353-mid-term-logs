@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\cong\AppData\Local\Temp\py-run-00gelpnz\main.py", line 17, in <module>
-    print(int(input("Nhập lại:")))
-              ~~~~~^^^^^^^^^^^^^
-EOFError: EOF when reading a line

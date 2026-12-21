@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-yin5fhlm\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-3tkk17ga\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-u4_bynwk\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-vuzwg0a9\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-p0k39s5v\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-o79b48d0\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-nm36beeg\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-8q1s5tvl\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-v27q8llo\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\cong\AppData\Local\Temp\py-run-r5mc443i\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
